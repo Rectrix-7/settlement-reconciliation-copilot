@@ -1,0 +1,146 @@
+transaction_id,matched_bank_ref,confidence,reason,needs_review
+T0001,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0002,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0003,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0004,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0005,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0006,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0007,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0008,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0009,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0010,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0011,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0012,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0013,BNK0001,high,"exact settlement_id match, amounts tie out",no
+T0014,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0015,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0016,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0017,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0018,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0019,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0020,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0021,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0022,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0023,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0024,BNK0002,high,"exact settlement_id match, amounts tie out",no
+T0025,BNK0003,medium,UTR missing on this transaction - cannot independently verify against bank narration,yes
+T0026,BNK0003,high,"exact settlement_id match, amounts tie out",no
+T0027,BNK0003,high,"exact settlement_id match, amounts tie out",no
+T0028,BNK0003,high,"exact settlement_id match, amounts tie out",no
+T0029,BNK0003,high,"exact settlement_id match, amounts tie out",no
+T0030,BNK0003,high,"exact settlement_id match, amounts tie out",no
+T0031,BNK0003,high,"exact settlement_id match, amounts tie out",no
+T0032,BNK0003,high,"exact settlement_id match, amounts tie out",no
+T0033,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0034,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0035,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0036,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0037,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0038,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0039,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0040,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0041,BNK0004,high,"exact settlement_id match, amounts tie out",no
+T0042,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0043,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0044,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0045,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0046,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0047,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0048,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0049,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0050,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0051,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0052,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0053,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0054,BNK0005,high,"exact settlement_id match, amounts tie out",no
+T0055,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0056,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0057,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0058,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0059,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0060,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0061,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0062,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0063,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0064,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0065,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0066,BNK0006,high,"exact settlement_id match, amounts tie out",no
+T0067,,low,"settlement_id 'S007' maps to multiple bank credits (BNK0007,BNK0008) - likely duplicate/corrupted ID, needs human review",yes
+T0068,,low,"settlement_id 'S007' maps to multiple bank credits (BNK0007,BNK0008) - likely duplicate/corrupted ID, needs human review",yes
+T0069,,low,"settlement_id 'S007' maps to multiple bank credits (BNK0007,BNK0008) - likely duplicate/corrupted ID, needs human review",yes
+T0070,,low,"settlement_id 'S007' maps to multiple bank credits (BNK0007,BNK0008) - likely duplicate/corrupted ID, needs human review",yes
+T0071,,low,"settlement_id 'S007' maps to multiple bank credits (BNK0007,BNK0008) - likely duplicate/corrupted ID, needs human review",yes
+T0072,,low,"settlement_id 'S007' maps to multiple bank credits (BNK0007,BNK0008) - likely duplicate/corrupted ID, needs human review",yes
+T0073,,low,"settlement_id 'S007' maps to multiple bank credits (BNK0007,BNK0008) - likely duplicate/corrupted ID, needs human review",yes
+T0074,,low,"settlement_id 'S007' maps to multiple bank credits (BNK0007,BNK0008) - likely duplicate/corrupted ID, needs human review",yes
+T0075,,low,settlement_id 'S008' not found in bank statement,yes
+T0076,,low,settlement_id 'S008' not found in bank statement,yes
+T0077,,low,settlement_id 'S008' not found in bank statement,yes
+T0078,,low,settlement_id 'S008' not found in bank statement,yes
+T0079,,low,settlement_id 'S008' not found in bank statement,yes
+T0080,,low,settlement_id 'S008' not found in bank statement,yes
+T0081,,low,settlement_id 'S008' not found in bank statement,yes
+T0082,,low,settlement_id 'S008' not found in bank statement,yes
+T0083,,low,settlement_id 'S008' not found in bank statement,yes
+T0084,,low,settlement_id 'S008' not found in bank statement,yes
+T0085,,low,settlement_id 'S008' not found in bank statement,yes
+T0086,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0087,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0088,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0089,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0090,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0091,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0092,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0093,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0094,BNK0009,high,"exact settlement_id match, amounts tie out",no
+T0095,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0096,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0097,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0098,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0099,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0100,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0101,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0102,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0103,BNK0010,medium,bank credit landed 5 days from stated settlement date - outside normal T+1/T+2 window,yes
+T0104,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0105,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0106,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0107,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0108,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0109,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0110,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0111,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0112,BNK0011,high,"exact settlement_id match, amounts tie out",no
+T0113,,low,settlement_id 'S012' not found in bank statement,yes
+T0114,,low,settlement_id 'S012' not found in bank statement,yes
+T0115,,low,settlement_id 'S012' not found in bank statement,yes
+T0116,,low,settlement_id 'S012' not found in bank statement,yes
+T0117,,low,settlement_id 'S012' not found in bank statement,yes
+T0118,,low,settlement_id 'S012' not found in bank statement,yes
+T0119,,low,settlement_id 'S012' not found in bank statement,yes
+T0120,,low,settlement_id 'S012' not found in bank statement,yes
+T0123,BNK0014,medium,UTR missing on this transaction - cannot independently verify against bank narration,yes
+T0124,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0125,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0126,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0127,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0128,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0129,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0130,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0131,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0132,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0133,BNK0014,high,"exact settlement_id match, amounts tie out",no
+T0134,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0135,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0136,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0137,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0138,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0139,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0140,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0141,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0142,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0143,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0144,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0145,BNK0015,high,"exact settlement_id match, amounts tie out",no
+T0121,,none,"no settlement_id/UTR and 2 plausible bank credit(s) found (BNK0012,BNK0013) - cannot resolve without human input",yes
+T0122,,none,"no settlement_id/UTR and 2 plausible bank credit(s) found (BNK0012,BNK0013) - cannot resolve without human input",yes
